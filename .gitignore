@@ -9,3 +9,5 @@ venv
 .codex
 .tanstack
 migrations
+
+log.json
